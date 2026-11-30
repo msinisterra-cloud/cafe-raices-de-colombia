@@ -165,3 +165,4 @@ Para encontrar todos los pendientes, busca `POR CONFIRMAR` en la carpeta. En pan
 - Textos de retracto alineados con Términos (art. 47, excepción para alimentos; reporte en 48 h).
 - Portafolio de servicios actualizado (kits, envíos, contacto real, QR de WhatsApp y del sitio).
 - docs/correo-bienvenida.html: correo de bienvenida con la infografía, para copiar y pegar en Gmail (campaña de email marketing sin costo).
+- Video publicitario desde YouTube: https://youtu.be/5yZw-f-0Dfw (el archivo local queda como respaldo).

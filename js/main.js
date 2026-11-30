@@ -32,7 +32,7 @@ const WHATSAPP_ENLACE = "https://wa.me/qr/WHMEFG4CETLZN1";
 
 // ID del video publicitario de YouTube (40-50 s). Es lo que va después de "watch?v=".
 // Ejemplo: para https://www.youtube.com/watch?v=abcdefghijk el ID es "abcdefghijk".
-const YOUTUBE_VIDEO_ID = "[POR CONFIRMAR]";
+const YOUTUBE_VIDEO_ID = "5yZw-f-0Dfw"; // https://youtu.be/5yZw-f-0Dfw (canal @caferaicesdecolombia)
 // Video corto de preparación ("café colado en 3 pasos"), opcional.
 const YOUTUBE_VIDEO_RECETA_ID = "[POR CONFIRMAR]";
 

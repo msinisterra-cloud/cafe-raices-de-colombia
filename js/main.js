@@ -455,7 +455,7 @@ const ESLOGAN = "De nuestras raíces a tu taza";
     retracto: {
       pregunta: "Retracto",
       palabras: /retract|arrepent|ya no lo quiero|devolver la compra/,
-      texto: "Tienes derecho de retracto dentro de los 5 días hábiles siguientes a la entrega, según el artículo 47 de la Ley 1480 de 2011.",
+      texto: "El retracto se aplica según el artículo 47 de la Ley 1480 de 2011, que tiene excepciones para alimentos; si tu café llega dañado o diferente, repórtalo dentro de las 48 horas siguientes a la entrega.",
       enlace: { href: "legal.html#retracto", texto: "Ver condiciones" }
     },
     devoluciones: {
@@ -1394,7 +1394,7 @@ const ESLOGAN = "De nuestras raíces a tu taza";
         <h3>Pago</h3>
         <p>${esc(medio ? medio.nombre : "")}</p>
         <div class="info-vendedor" style="margin-bottom:16px"><p><strong>Vendedor</strong> (Ley 1480 de 2011, art. 50)</p>${htmlVendedor()}</div>
-        <p class="pequeno suave">${NUMERO_WHATSAPP_LISTO ? "Al confirmar se abre WhatsApp con tu pedido ya escrito." : "Al confirmar se abre nuestro chat de WhatsApp y tu pedido queda copiado: solo pégalo en el chat y envíalo."} Tienes derecho de retracto dentro de los 5 días hábiles siguientes a la entrega.</p>
+        <p class="pequeno suave">${NUMERO_WHATSAPP_LISTO ? "Al confirmar se abre WhatsApp con tu pedido ya escrito." : "Al confirmar se abre nuestro chat de WhatsApp y tu pedido queda copiado: solo pégalo en el chat y envíalo."} Si tu café llega dañado o diferente, repórtalo dentro de las 48 horas siguientes a la entrega; el retracto se aplica según el artículo 47 de la Ley 1480 de 2011.</p>
         ${puedePagarEnLinea() ? `<div class="info-vendedor" style="margin-bottom:16px" id="bloque-wompi">
           <p><strong>Pago en línea con Wompi</strong> · <span class="pendiente">MODO DE PRUEBAS: no se cobra dinero real</span></p>
           <p class="pequeno">Para probar: tarjeta <strong>4242 4242 4242 4242</strong> (aprobada) o <strong>4111 1111 1111 1111</strong> (rechazada), con cualquier fecha futura y cualquier CVC; Nequi <strong>3991111111</strong> (aprobado).</p>

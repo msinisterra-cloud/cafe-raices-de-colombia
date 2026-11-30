@@ -34,7 +34,7 @@ const WHATSAPP_ENLACE = "https://wa.me/qr/WHMEFG4CETLZN1";
 // Ejemplo: para https://www.youtube.com/watch?v=abcdefghijk el ID es "abcdefghijk".
 const YOUTUBE_VIDEO_ID = "5yZw-f-0Dfw"; // https://youtu.be/5yZw-f-0Dfw (canal @caferaicesdecolombia)
 // Video corto de preparación ("café colado en 3 pasos"), opcional.
-const YOUTUBE_VIDEO_RECETA_ID = "[POR CONFIRMAR]";
+const YOUTUBE_VIDEO_RECETA_ID = "-Miu_TgZODE"; // https://youtu.be/-Miu_TgZODE
 
 // Copia del video publicitario alojada en el propio sitio. Se usa mientras no
 // esté el ID de YouTube; cuando se pegue el ID arriba, el sitio muestra YouTube.
@@ -981,7 +981,7 @@ const ESLOGAN = "De nuestras raíces a tu taza";
               <img src="${p.imagen}" alt="Bolsa kraft con etiqueta verde de Café Raíces de Colombia de ${esc(p.peso)}" width="300" height="411">
               <figcaption class="suave pequeno" style="margin-top:8px">Bolsa de ${esc(p.peso)}: kraft, con válvula unidireccional y sellado al vacío. Imagen del empaque del proyecto.</figcaption>
             </figure>
-            <div class="foto-pendiente"><div><strong>[FOTO REAL POR CONFIRMAR]</strong>Foto de la bolsa de ${esc(p.peso)} abierta, con el café molido y en grano.</div></div>
+            <figure class="foto-real" style="margin:0"><img src="img/fotos/cafe-tostado-molino.webp" alt="Café tostado en grano en la tolva de un molino manual" width="1050" height="1400" loading="lazy"><figcaption class="suave pequeno">Café tostado en grano, listo para moler.</figcaption></figure>
           </div>
 
           <div class="ficha-compra">

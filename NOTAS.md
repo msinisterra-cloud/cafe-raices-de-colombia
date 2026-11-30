@@ -166,3 +166,7 @@ Para encontrar todos los pendientes, busca `POR CONFIRMAR` en la carpeta. En pan
 - Portafolio de servicios actualizado (kits, envíos, contacto real, QR de WhatsApp y del sitio).
 - docs/correo-bienvenida.html: correo de bienvenida con la infografía, para copiar y pegar en Gmail (campaña de email marketing sin costo).
 - Video publicitario desde YouTube: https://youtu.be/5yZw-f-0Dfw (el archivo local queda como respaldo).
+
+### 30-11-2026 · Fotos reales y video de receta
+- Fotos del equipo de campo en Nosotros (cosecha), ficha de producto (grano tostado), Aprende a preparar (tinto) y galería «Así se ve el origen». Siguen pendientes las fotos de los integrantes.
+- Video de receta desde YouTube: https://youtu.be/-Miu_TgZODE

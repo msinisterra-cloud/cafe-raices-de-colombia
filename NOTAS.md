@@ -163,3 +163,4 @@ Para encontrar todos los pendientes, busca `POR CONFIRMAR` en la carpeta. En pan
 ### 30-11-2026 · Textos pendientes
 - Pago en línea (Ayuda), cobro del Club (Club y Términos) e inicio de sesión (Mi cuenta) quedan explicados para la versión académica.
 - Textos de retracto alineados con Términos (art. 47, excepción para alimentos; reporte en 48 h).
+- Portafolio de servicios actualizado (kits, envíos, contacto real, QR de WhatsApp y del sitio).

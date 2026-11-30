@@ -164,3 +164,4 @@ Para encontrar todos los pendientes, busca `POR CONFIRMAR` en la carpeta. En pan
 - Pago en línea (Ayuda), cobro del Club (Club y Términos) e inicio de sesión (Mi cuenta) quedan explicados para la versión académica.
 - Textos de retracto alineados con Términos (art. 47, excepción para alimentos; reporte en 48 h).
 - Portafolio de servicios actualizado (kits, envíos, contacto real, QR de WhatsApp y del sitio).
+- docs/correo-bienvenida.html: correo de bienvenida con la infografía, para copiar y pegar en Gmail (campaña de email marketing sin costo).

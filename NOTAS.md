@@ -159,3 +159,6 @@ Para encontrar todos los pendientes, busca `POR CONFIRMAR` en la carpeta. En pan
 
 ### 25-11-2026 · Correo de la tienda
 - moliendacaferaicesdecolombia@gmail.com como enlace mailto en el pie de página, Ayuda y Términos (incluido el correo para temas de datos).
+
+### 30-11-2026 · Textos pendientes
+- Pago en línea (Ayuda), cobro del Club (Club y Términos) e inicio de sesión (Mi cuenta) quedan explicados para la versión académica.
